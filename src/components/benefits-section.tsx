@@ -97,8 +97,8 @@ export function BenefitsSection() {
             </div>
             <div className="aspect-video rounded-xl overflow-hidden bg-background">
               <img
-                src="/pilates-instructor-helping-student-with-personaliz.jpg"
-                alt="Instrutor de Pilates auxiliando aluno"
+                src="/pilates-instructor-helping-student-with-personaliz.jpeg"
+                alt="Espaço completo e equipado"
                 className="w-full h-full object-cover"
               />
             </div>
