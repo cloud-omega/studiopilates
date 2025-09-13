@@ -66,7 +66,7 @@ export function HeroSection() {
           <div className="relative">
             <div className="aspect-square rounded-2xl overflow-hidden bg-muted">
               <img
-                src="/modern-pilates-studio-with-equipment-and-natural-l.jpg"
+                src="/modern-pilates-studio-with-equipment-and-natural-l.jpeg"
                 alt="Estúdio Pilates Magleides - Ambiente moderno e acolhedor"
                 className="w-full h-full object-cover"
               />
@@ -77,7 +77,7 @@ export function HeroSection() {
                   <Heart className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-semibold">+500</p>
+                  <p className="font-semibold">***</p>
                   <p className="text-sm text-muted-foreground">Alunos satisfeitos</p>
                 </div>
               </div>
