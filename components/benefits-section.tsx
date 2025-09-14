@@ -42,7 +42,7 @@ export function BenefitsSection() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-6 py-3 rounded-full text-sm font-semibold mb-6">
             <Sparkles className="h-4 w-4" />
-            Transformação Garantida
+            Começe hoje a sua transformação
           </div>
           <h2 className="text-4xl lg:text-6xl font-bold text-balance mb-6">
             Por que o Pilates vai
