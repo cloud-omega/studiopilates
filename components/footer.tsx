@@ -44,27 +44,8 @@ export function Footer() {
             </div>
           </div>
 
-          <div>
-            <h4 className="font-semibold mb-4">Horários</h4>
-            <div className="space-y-2 text-muted-foreground">
-              <div className="flex justify-between">
-                <span>Segunda a Sexta:</span>
-                <span>06:00 - 21:00</span>
-              </div>
-              <div className="flex justify-between">
-                <span>Sábado:</span>
-                <span>07:00 - 17:00</span>
-              </div>
-              <div className="flex justify-between">
-                <span>Domingo:</span>
-                <span>08:00 - 14:00</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
         <div className="border-t border-border mt-8 pt-8 text-center">
-          <p className="text-muted-foreground">© 2024 Pilates Magleides. Todos os direitos reservados.</p>
+          <p className="text-muted-foreground">© 2025 Pilates Magleides. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>
