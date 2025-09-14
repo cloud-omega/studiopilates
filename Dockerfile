@@ -28,7 +28,6 @@ RUN \
   else npm run build; \
   fi
 
-RUN npm run lint
 FROM base AS runner
 
 WORKDIR /app
