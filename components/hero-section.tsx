@@ -12,12 +12,13 @@ export function HeroSection() {
             <div className="space-y-4">
               <h1 className="text-4xl lg:text-6xl font-bold text-balance leading-tight">
                 Transforme seu
-                <span className="text-primary block">bem-estar</span>
-                com Pilates
+                <span className="text-primary block">CORPO e MENTE</span>
+                com o Pilates
               </h1>
               <p className="text-xl text-muted-foreground text-pretty leading-relaxed">
                 No Estúdio Pilates Magleides, oferecemos um ambiente acolhedor e profissional para você descobrir os
                 benefícios do Pilates para sua saúde física e mental.
+		Localizado no centro de Duque de Caxias, próximo da igreja de Santo Antônio, com fácil acesso e ambiente preparado para seu momento Pilates.
               </p>
             </div>
 
@@ -35,9 +36,6 @@ export function HeroSection() {
               >
                 Agende sua Aula Experimental
                 <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-              <Button variant="outline" size="lg" className="text-lg px-8 bg-transparent">
-                Conheça nossos Planos
               </Button>
             </div>
 

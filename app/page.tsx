@@ -4,6 +4,7 @@ import { BenefitsSection } from "@/components/benefits-section"
 import { SocialMediaGallery } from "@/components/instagram-gallery"
 import { ContactSection } from "@/components/contact-section"
 import { Footer } from "@/components/footer"
+import { FloatingWhatsApp } from "@/components/floating-whatsapp"
 
 export default function Home() {
   return (
@@ -14,6 +15,8 @@ export default function Home() {
       <SocialMediaGallery />
       <ContactSection />
       <Footer />
+      <FloatingWhatsApp />
     </main>
   )
 }
+
