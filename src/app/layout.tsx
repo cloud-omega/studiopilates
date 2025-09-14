@@ -6,7 +6,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Pilates Magleides',
-  description: 'Seu espaço de Pilates em Duque de Caxias',
+  description: 'Seu espaço de Pilates no centro de Duque de Caxias!',
   generator: 'cloudomega.sytes.net',
 }
 

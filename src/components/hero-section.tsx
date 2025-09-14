@@ -77,7 +77,7 @@ export function HeroSection() {
                   <Heart className="h-5 w-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-semibold">***</p>
+                  <p className="font-semibold">*</p>
                   <p className="text-sm text-muted-foreground">Venha conhecer nosso espaço!</p>
                 </div>
               </div>
