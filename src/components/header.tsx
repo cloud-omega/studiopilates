@@ -57,7 +57,14 @@ export function Header() {
                 Contato
               </a>
               <div className="px-3 py-2">
-                <Button className="w-full bg-primary hover:bg-primary/90">Agende sua Aula</Button>
+                <Button className="w-full bg-primary hover:bg-primary/90"
+                onClick={() =>
+                  window.open(
+                    "https://wa.me/5521974762687?text=Olá! Gostaria de agendar uma aula experimental de Pilates.",
+                    "_blank",
+                  )
+                }
+                >Agende sua Aula</Button>
               </div>
             </div>
           </div>

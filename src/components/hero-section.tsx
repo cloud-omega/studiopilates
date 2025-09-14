@@ -78,7 +78,7 @@ export function HeroSection() {
                 </div>
                 <div>
                   <p className="font-semibold">***</p>
-                  <p className="text-sm text-muted-foreground">Alunos satisfeitos</p>
+                  <p className="text-sm text-muted-foreground">Venha conhecer nosso espaço!</p>
                 </div>
               </div>
             </div>
