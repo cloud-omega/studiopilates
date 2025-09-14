@@ -69,14 +69,14 @@ export function ContactSection() {
                 </p>
                 <div className="aspect-video rounded-lg overflow-hidden bg-muted">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.1234567890123!2d-43.31234567890123!3d-22.78901234567890!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDQ3JzIwLjQiUyA0M8KwMTgnNDQuNCJX!5e0!3m2!1spt-BR!2sbr!4v1234567890123!5m2!1spt-BR!2sbr"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3678.447073980648!2d-43.31264092491567!3d-22.78589227934034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997ba98d6fa283%3A0xf68bb5bcf50794cf!2sPilates%20Magleides!5e0!3m2!1spt-BR!2sbr!4v1757875603666!5m2!1spt-BR!2sbr" 
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Localização do Pilates Magleides"
+                    title="Studio Pilates Magleides"
                   />
                 </div>
               </CardContent>
