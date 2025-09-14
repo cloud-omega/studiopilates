@@ -29,10 +29,6 @@ export function Footer() {
                 <Phone className="h-4 w-4 text-primary" />
                 <span className="text-muted-foreground">(21) 97476-2687</span>
               </div>
-              <div className="flex items-center gap-3">
-                <Mail className="h-4 w-4 text-primary" />
-                <span className="text-muted-foreground">contato@pilatesmagleides.com.br</span>
-              </div>
               <div className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 text-primary mt-1" />
                 <span className="text-muted-foreground">

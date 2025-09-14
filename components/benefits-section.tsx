@@ -147,7 +147,7 @@ export function BenefitsSection() {
               <div className="relative">
                 <div className="aspect-[4/3] rounded-2xl overflow-hidden bg-white/10 backdrop-blur-sm">
                   <img
-                    src="/pilates-instructor-helping-student-with-personaliz.jpg"
+                    src="/pilates-instructor-helping-student-with-personaliz.jpeg"
                     alt="Avaliação personalizada no Pilates Magleides"
                     className="w-full h-full object-cover"
                   />
