@@ -29,7 +29,14 @@ export function Header() {
             <a href="#contato" className="text-foreground hover:text-primary transition-colors">
               Contato
             </a>
-            <Button className="bg-primary hover:bg-primary/90">Agende sua Aula</Button>
+                <Button variant="ghost" className="w-full bg-primary hover:bg-primary/90"
+                onClick={() =>
+                  window.open(
+                    "https://wa.me/5521974762687?text=Olá! Gostaria de agendar uma aula experimental de Pilates.",
+                    "_blank",
+                  )
+                }
+                >Agende aqui!</Button>
           </nav>
 
           {/* Mobile menu button */}
