@@ -41,14 +41,9 @@ export function Header() {
 
           {/* Mobile menu button */}
           <div className="md:hidden">
-                <Button variant="ghost" className="w-full bg-primary hover:bg-primary/90"
-                onClick={() =>
-                  window.open(
-                    "https://wa.me/5521974762687?text=Olá! Gostaria de agendar uma aula experimental de Pilates.",
-                    "_blank",
-                  )
-                }
-                >Agende aqui!</Button>
+            <Button variant="ghost" size="icon" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </Button>
           </div>
         </div>
 
