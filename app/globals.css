@@ -4,40 +4,40 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated color tokens to match Pilates studio design brief with health and wellness theme */
-  --background: oklch(1 0 0); /* Pure white for clean backgrounds */
-  --foreground: oklch(0.25 0 0); /* Dark gray for primary text */
-  --card: oklch(0.98 0.02 142); /* Light green tint for cards */
-  --card-foreground: oklch(0.25 0 0); /* Dark gray text on cards */
-  --popover: oklch(1 0 0); /* White for popovers */
-  --popover-foreground: oklch(0.25 0 0); /* Dark gray text */
-  --primary: oklch(0.45 0.15 142); /* Health-focused green for primary actions */
-  --primary-foreground: oklch(1 0 0); /* White text on primary */
-  --secondary: oklch(0.7 0.18 120); /* Lime green accent */
-  --secondary-foreground: oklch(1 0 0); /* White text on secondary */
-  --muted: oklch(0.98 0.02 142); /* Light green muted backgrounds */
-  --muted-foreground: oklch(0.45 0 0); /* Medium gray for muted text */
-  --accent: oklch(0.7 0.18 120); /* Lime green for highlights */
-  --accent-foreground: oklch(1 0 0); /* White text on accent */
-  --destructive: oklch(0.55 0.22 25); /* Red for errors */
-  --destructive-foreground: oklch(1 0 0); /* White text on destructive */
-  --border: oklch(0.92 0.01 142); /* Light green-tinted borders */
-  --input: oklch(1 0 0); /* White input backgrounds */
-  --ring: oklch(0.45 0.15 142 / 0.5); /* Green focus ring */
-  --chart-1: oklch(0.45 0.15 142);
-  --chart-2: oklch(0.7 0.18 120);
-  --chart-3: oklch(0.65 0.2 35);
-  --chart-4: oklch(0.55 0.22 25);
-  --chart-5: oklch(0.35 0 0);
+  /* Updated color tokens from green to blue theme */
+  --background: #ffffff; /* Pure white for clean backgrounds */
+  --foreground: #374151; /* Dark gray for primary text */
+  --card: #eff6ff; /* Light blue tint for cards */
+  --card-foreground: #374151; /* Dark gray text on cards */
+  --popover: #ffffff; /* White for popovers */
+  --popover-foreground: #374151; /* Dark gray text */
+  --primary: #1e3a8a; /* Deep blue for primary actions */
+  --primary-foreground: #ffffff; /* White text on primary */
+  --secondary: #3b82f6; /* Bright blue accent */
+  --secondary-foreground: #ffffff; /* White text on secondary */
+  --muted: #eff6ff; /* Light blue muted backgrounds */
+  --muted-foreground: #374151; /* Medium gray for muted text */
+  --accent: #3b82f6; /* Bright blue for highlights */
+  --accent-foreground: #ffffff; /* White text on accent */
+  --destructive: #ea580c; /* Orange for errors */
+  --destructive-foreground: #ffffff; /* White text on destructive */
+  --border: #e5e7eb; /* Light gray borders */
+  --input: #ffffff; /* White input backgrounds */
+  --ring: rgba(59, 130, 246, 0.5); /* Blue focus ring */
+  --chart-1: #1e3a8a;
+  --chart-2: #3b82f6;
+  --chart-3: #ea580c;
+  --chart-4: #f97316;
+  --chart-5: #eff6ff;
   --radius: 0.5rem;
-  --sidebar: oklch(1 0 0);
-  --sidebar-foreground: oklch(0.25 0 0);
-  --sidebar-primary: oklch(0.98 0.02 142);
-  --sidebar-primary-foreground: oklch(0.25 0 0);
-  --sidebar-accent: oklch(0.7 0.18 120);
-  --sidebar-accent-foreground: oklch(1 0 0);
-  --sidebar-border: oklch(0.92 0.01 142);
-  --sidebar-ring: oklch(0.45 0.15 142 / 0.5);
+  --sidebar: #ffffff;
+  --sidebar-foreground: #374151;
+  --sidebar-primary: #1e3a8a;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #3b82f6;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: rgba(59, 130, 246, 0.5);
 }
 
 .dark {
@@ -124,3 +124,33 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Added custom animations for more engaging interactions */
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.6);
+  }
+}
+
+.float-animation {
+  animation: float 3s ease-in-out infinite;
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+

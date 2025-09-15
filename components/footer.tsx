@@ -1,4 +1,4 @@
-import { Instagram, Phone, Mail, MapPin } from "lucide-react"
+import { Instagram, Phone, Mail, MapPin, Facebook } from "lucide-react"
 
 export function Footer() {
   return (
