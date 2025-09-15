@@ -19,6 +19,14 @@ export function Footer() {
               >
                 <Instagram className="h-5 w-5 text-primary" />
               </a>
+              <a
+                href="https://www.facebook.com/profile.php?id=61577958371976"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-primary/10 p-2 rounded-full hover:bg-primary/20 transition-colors"
+              >
+                <Facebook className="h-5 w-5 text-primary" />
+              </a>
             </div>
           </div>
 
