@@ -48,7 +48,7 @@ export function HeroSection() {
               </div>
               <div className="text-center">
                 <div className="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <Zap className="h-6 w-6 text-primary" />
+                  <Zap className="h-6 w-6 text-primary" >TotalPass</Zap>
                 </div>
                 <p className="text-sm font-medium">Energia</p>
               </div>
