@@ -40,7 +40,8 @@ USER nextjs
 
 
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
-COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+#COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+COPY --from=builder --chown=nextjs:nodejs /app/.next/ ./.next/
 
 ARG ENV_VARIABLE
 ENV ENV_VARIABLE=${ENV_VARIABLE}
@@ -50,3 +51,4 @@ ENV NEXT_TELEMETRY_DISABLED=1
 
 
 CMD ["node", "server.js"]
+
