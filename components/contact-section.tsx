@@ -76,7 +76,7 @@ export function ContactSection() {
                   </div>
                   <div className="flex justify-between items-center py-2 border-b border-muted">
                     <span className="font-medium">Sexta-feira</span>
-                    <span className="text-muted-foreground">Fechado</span>
+                    <span className="text-primary font-semibold">16:00 - 20:00</span>
                   </div>
                   <div className="flex justify-between items-center py-2 border-b border-muted">
                     <span className="font-medium">Sábado</span>
