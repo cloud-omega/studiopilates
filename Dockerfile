@@ -1,5 +1,4 @@
-#FROM node:22-alpine AS base
-FROM cgr.dev/chainguard/node:latest AS base
+FROM node:22-alpine AS base
 FROM base AS builder
 
 WORKDIR /app
@@ -33,12 +32,15 @@ FROM base AS runner
 
 WORKDIR /app
 
-#RUN addgroup --system --gid 1001 nodejs
-#RUN adduser --system --uid 1001 nextjs
+RUN addgroup --system --gid 1001 nodejs
+RUN adduser --system --uid 1001 nextjs
 
 COPY --from=builder /app/public ./public
-#USER nextjs
+USER nextjs
 
+
+#COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+#COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 COPY --from=builder --chown=nextjs:nodejs /app/.next/ ./.next/
 
 ARG ENV_VARIABLE
@@ -49,6 +51,3 @@ ENV NEXT_TELEMETRY_DISABLED=1
 
 
 CMD ["node", "server.js"]
-
-
-
