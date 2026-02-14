@@ -33,11 +33,11 @@ FROM base AS runner
 
 WORKDIR /app
 
-RUN addgroup --system --gid 1001 nodejs
-RUN adduser --system --uid 1001 nextjs
+#RUN addgroup --system --gid 1001 nodejs
+#RUN adduser --system --uid 1001 nextjs
 
 COPY --from=builder /app/public ./public
-USER nextjs
+#USER nextjs
 
 COPY --from=builder --chown=nextjs:nodejs /app/.next/ ./.next/
 
@@ -49,5 +49,6 @@ ENV NEXT_TELEMETRY_DISABLED=1
 
 
 CMD ["node", "server.js"]
+
 
 
