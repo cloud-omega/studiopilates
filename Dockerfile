@@ -1,4 +1,4 @@
-FROM node:25-alpine AS base
+FROM node:22-alpine AS base
 
 # =========================
 # Builder
@@ -52,4 +52,5 @@ USER nextjs
 
 EXPOSE 3000
 CMD ["node", "server.js"]
+
 
