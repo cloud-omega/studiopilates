@@ -1,4 +1,4 @@
-FROM node:22-alpine AS base
+FROM node:25-alpine AS base
 FROM base AS builder
 
 WORKDIR /app
@@ -35,14 +35,12 @@ WORKDIR /app
 RUN addgroup --system --gid 1001 nodejs
 RUN adduser --system --uid 1001 nextjs
 
-COPY . .
 COPY --from=builder /app/public ./public
-USER nextjs
-
-
-#COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 #COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 COPY --from=builder --chown=nextjs:nodejs /app/.next/ ./.next/
+
+USER nextjs
 
 ARG ENV_VARIABLE
 ENV ENV_VARIABLE=${ENV_VARIABLE}
@@ -52,3 +50,4 @@ ENV NEXT_TELEMETRY_DISABLED=1
 
 
 CMD ["node", "server.js"]
+
