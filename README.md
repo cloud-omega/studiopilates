@@ -1,2 +1,2 @@
 # studiopilates
-Landing Page.
+Landing Page 2026
