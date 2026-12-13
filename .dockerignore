@@ -1,0 +1,7 @@
+.git
+.next
+node_modules
+coverage
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*

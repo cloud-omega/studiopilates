@@ -1,59 +1,33 @@
-import { Instagram, Phone, Mail, MapPin, Facebook } from "lucide-react"
+import { Instagram, MapPin, MessageCircle } from "lucide-react"
+
+const footerLinks = [
+  { href: "https://www.instagram.com/studiopilatesmagleides/", label: "Instagram" },
+  { href: "https://wellhub.com/pt-br/search/partners/pilates-magleides-centro/", label: "Wellhub" },
+  { href: "https://totalpass.com/br/academias/pilates-magleides/", label: "TotalPass" },
+]
 
 export function Footer() {
   return (
-    <footer className="bg-muted py-12">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-2 gap-8">
+    <footer className="site-footer">
+      <div className="site-container">
+        <div className="footer-main">
           <div>
-            <h3 className="text-2xl font-bold text-primary mb-4">Pilates Magleides</h3>
-            <p className="text-muted-foreground mb-4 leading-relaxed">
-              Transformando vidas através do Pilates com profissionalismo, cuidado e dedicação em Duque de Caxias.
-            </p>
-            <div className="flex gap-4">
-              <a
-                href="https://instagram.com/studiopilatesmagleides"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-primary/10 p-2 rounded-full hover:bg-primary/20 transition-colors"
-              >
-                <Instagram className="h-5 w-5 text-primary" />
-              </a>
-              <a
-                href="https://www.facebook.com/profile.php?id=61577958371976"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-primary/10 p-2 rounded-full hover:bg-primary/20 transition-colors"
-              >
-                <Facebook className="h-5 w-5 text-primary" />
-              </a>
-            </div>
+            <a className="brand footer-brand" href="#inicio">
+              <span className="brand-mark" aria-hidden="true">M</span>
+              <span className="brand-name">Studio Pilates <strong>Magleides</strong></span>
+            </a>
+            <p className="footer-address"><MapPin size={15} aria-hidden="true" /> Rua Nunes Alves, 56, sala 201<br /><span>Centro, Duque de Caxias, RJ</span></p>
           </div>
-
-          <div>
-            <h4 className="font-semibold mb-4">Contato</h4>
-            <div className="space-y-3">
-              <div className="flex items-center gap-3">
-                <Phone className="h-4 w-4 text-primary" />
-                <span className="text-muted-foreground">(21) 97476-2687</span>
-              </div>
-              <div className="flex items-start gap-3">
-                <MapPin className="h-4 w-4 text-primary mt-1" />
-                <span className="text-muted-foreground">
-                  Rua Nunes Alves, 56, Sala 201
-                  <br />
-                  Duque de Caxias - RJ
-                </span>
-              </div>
-            </div>
+          <div className="footer-links">
+            <a href="https://wa.me/5521974762687" target="_blank" rel="noopener noreferrer"><MessageCircle size={16} aria-hidden="true" /> WhatsApp</a>
+            {footerLinks.map((link) => <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer">{link.label === "Instagram" && <Instagram size={16} aria-hidden="true" />}{link.label}</a>)}
           </div>
         </div>
-
-        <div className="border-t border-border mt-8 pt-8 text-center">
-          <p className="text-muted-foreground">© 2025 Pilates Magleides. Todos os direitos reservados.</p>
+        <div className="footer-bottom">
+          <span>© {new Date().getFullYear()} Studio Pilates Magleides. Todos os direitos reservados.</span>
+          <a href="#inicio">Voltar ao início ↑</a>
         </div>
       </div>
     </footer>
   )
 }
-
