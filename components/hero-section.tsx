@@ -1,88 +1,36 @@
-"use client"
-
-import { Button } from "@/components/ui/button"
-import { ArrowRight, Heart, Zap, Users } from "lucide-react"
+import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react"
 
 export function HeroSection() {
   return (
-    <section id="inicio" className="relative py-20 lg:py-32 bg-gradient-to-br from-background to-muted">
-      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          <div className="space-y-8">
-            <div className="space-y-4">
-              <h1 className="text-4xl lg:text-6xl font-bold text-balance leading-tight">
-                Transforme seu
-                <span className="text-primary block">CORPO e MENTE</span>
-                com o Pilates
-              </h1>
-              <p className="text-xl text-muted-foreground text-pretty leading-relaxed">
-                No Estúdio Pilates Magleides, oferecemos um ambiente acolhedor e profissional para você descobrir os
-                benefícios do Pilates para sua saúde física e mental.
-		Localizado no centro de Duque de Caxias, próximo da igreja de Santo Antônio, com fácil acesso e ambiente preparado para seu momento Pilates.
-              </p>
-            </div>
-
-            <div className="flex flex-col sm:flex-row gap-4">
-              {/* Alterando botão para redirecionar para WhatsApp */}
-              <Button
-                size="lg"
-                className="bg-primary hover:bg-primary/90 text-lg px-8"
-                onClick={() =>
-                  window.open(
-                    "https://wa.me/5521974762687?text=Olá! Gostaria de agendar uma aula experimental de Pilates.",
-                    "_blank",
-                  )
-                }
-              >
-                Agende sua Aula Experimental
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-            </div>
-
-            <div className="grid grid-cols-3 gap-6 pt-8">
-              <div className="text-center">
-                <div className="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <Heart className="h-6 w-6 text-primary" />
-                </div>
-                <p className="text-sm font-medium">Saúde</p>
-              </div>
-              <div className="text-center">
-                <div className="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <Zap className="h-6 w-6 text-primary" >TotalPass</Zap>
-                </div>
-                <p className="text-sm font-medium">Energia</p>
-              </div>
-              <div className="text-center">
-                <div className="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <Users className="h-6 w-6 text-primary" />
-                </div>
-                <p className="text-sm font-medium">Comunidade</p>
-              </div>
-            </div>
+    <section id="inicio" className="hero">
+      <div className="hero-grid site-container">
+        <div className="hero-copy">
+          <p className="eyebrow"><span className="eyebrow-line" /> Pilates no Centro de Duque de Caxias</p>
+          <h1>Seu corpo em movimento.<br /><span>Sua vida em equilíbrio.</span></h1>
+          <p className="hero-description">
+            Um espaço dedicado à prática de Pilates, com um ambiente acolhedor no coração de Duque de Caxias.
+            Venha conhecer o Studio Pilates Magleides.
+          </p>
+          <div className="hero-actions">
+            <a className="button button-primary" href="https://wa.me/5521974762687?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20os%20hor%C3%A1rios%20do%20Studio%20Pilates%20Magleides." target="_blank" rel="noopener noreferrer">
+              Agendar uma conversa <ArrowUpRight size={18} aria-hidden="true" />
+            </a>
+            <a className="button button-secondary" href="https://www.instagram.com/studiopilatesmagleides/" target="_blank" rel="noopener noreferrer">
+              Conhecer o Instagram
+            </a>
           </div>
-
-          <div className="relative">
-            <div className="aspect-square rounded-2xl overflow-hidden bg-muted">
-              <img
-                src="/modern-pilates-studio-with-equipment-and-natural-l.jpeg"
-                alt="Estúdio Pilates Magleides - Ambiente moderno e acolhedor"
-                className="w-full h-full object-cover"
-              />
-            </div>
-            <div className="absolute -bottom-6 -left-6 bg-card p-6 rounded-xl shadow-lg border">
-              <div className="flex items-center gap-3">
-                <div className="bg-primary/10 p-2 rounded-full">
-                  <Heart className="h-5 w-5 text-primary" />
-                </div>
-                <div>
-                  <p className="font-semibold">*</p>
-                  <p className="text-sm text-muted-foreground">Venha conhecer nosso espaço!</p>
-                </div>
-              </div>
-            </div>
-          </div>
+          <p className="hero-location"><MapPin size={16} aria-hidden="true" /> Rua Nunes Alves, 56, sala 201</p>
+        </div>
+        <div className="hero-art" aria-label="Composição gráfica abstrata em tons de azul, representando equilíbrio e movimento" role="img">
+          <div className="art-orbit orbit-one" />
+          <div className="art-orbit orbit-two" />
+          <div className="art-disc"><span>movimento<br />com presença</span></div>
+          <span className="art-dot dot-one" />
+          <span className="art-dot dot-two" />
+          <div className="art-note"><span className="art-note-mark">M</span><span>Studio Pilates<br /><strong>Magleides</strong></span></div>
         </div>
       </div>
+      <a className="scroll-cue site-container" href="#studio"><ArrowDown size={16} aria-hidden="true" /> Conheça o studio</a>
     </section>
   )
 }
